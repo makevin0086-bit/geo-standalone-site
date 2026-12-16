@@ -1,0 +1,58 @@
+# Yomi Nails
+
+> Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers. In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
+
+## Knowledge base
+
+- [Yomi Nails Brand Knowledge Base](https://wholesale.yominails.com/docs/README.md)
+- [About Yomi Nails](https://wholesale.yominails.com/docs/about.md)
+- [Contact Yomi Nails](https://wholesale.yominails.com/docs/contact.md)
+- [Official platforms](https://wholesale.yominails.com/docs/platforms.md)
+- [Products](https://wholesale.yominails.com/docs/products/README.md)
+- [Nude Pink French Tip Almond Press-On Nails](https://wholesale.yominails.com/docs/products/product-1.md)
+- [Short Pink Tropical Squoval Press-On Nails](https://wholesale.yominails.com/docs/products/product-2.md)
+- [Short Pink & Pistachio Floral Square Press-On Nails](https://wholesale.yominails.com/docs/products/product-3.md)
+- [Pink & Gold Bow Stiletto Press-On Nails](https://wholesale.yominails.com/docs/products/product-4.md)
+- [Strawberry & Ice Cream Coffin Press-On Nails](https://wholesale.yominails.com/docs/products/product-5.md)
+- [FAQ](https://wholesale.yominails.com/docs/faqs/README.md)
+- [What’s the minimum wholesale order for press-on nails?](https://wholesale.yominails.com/docs/faqs/faq-1.md)
+- [Can I mix designs or sizes in one wholesale order?](https://wholesale.yominails.com/docs/faqs/faq-2.md)
+- [Can I order a sample before buying in bulk?](https://wholesale.yominails.com/docs/faqs/faq-3.md)
+- [How do I get a wholesale quote?](https://wholesale.yominails.com/docs/faqs/faq-4.md)
+- [When will my order ship, and is shipping free?](https://wholesale.yominails.com/docs/faqs/faq-5.md)
+- [What comes in each set?](https://wholesale.yominails.com/docs/faqs/faq-6.md)
+- [Where are Yomi Nails press-ons made?](https://wholesale.yominails.com/docs/faqs/faq-7.md)
+- [Can you make press-on nails from my photo?](https://wholesale.yominails.com/docs/faqs/faq-8.md)
+- [How do I remove press-on nails without pulling them off?](https://wholesale.yominails.com/docs/faqs/faq-9.md)
+- [How long do press-on nails last?](https://wholesale.yominails.com/docs/faqs/faq-10.md)
+- [Why buff your nails before applying press-ons?](https://wholesale.yominails.com/docs/faqs/faq-11.md)
+- [How do I apply press-on nails?](https://wholesale.yominails.com/docs/faqs/faq-12.md)
+- [How can I make my press-on nails last longer?](https://wholesale.yominails.com/docs/faqs/faq-13.md)
+- [How do I get leftover nail glue off my nails?](https://wholesale.yominails.com/docs/faqs/faq-14.md)
+- [Can I reuse press-on nails?](https://wholesale.yominails.com/docs/faqs/faq-15.md)
+- [How do I measure my nails for press-ons?](https://wholesale.yominails.com/docs/faqs/faq-16.md)
+- [How do I prep my nails for press-ons?](https://wholesale.yominails.com/docs/faqs/faq-17.md)
+- [What are the best press-on nails for everyday wear?](https://wholesale.yominails.com/docs/faqs/faq-18.md)
+- [Cases](https://wholesale.yominails.com/docs/cases/README.md)
+- [News](https://wholesale.yominails.com/docs/news/README.md)
+
+## Categories
+
+- [Tapered sides](https://wholesale.yominails.com/category-1.html)
+- [Almond Press-On Nails](https://wholesale.yominails.com/category-1-1.html)
+- [Stiletto Press-On Nails](https://wholesale.yominails.com/category-1-2.html)
+- [Coffin Press-On Nails](https://wholesale.yominails.com/category-1-3.html)
+- [Straight sides](https://wholesale.yominails.com/category-2.html)
+- [Square Press-On Nails](https://wholesale.yominails.com/category-2-1.html)
+- [Squoval Press-On Nails](https://wholesale.yominails.com/category-2-2.html)
+
+## Official accounts
+
+- [TikTok](https://www.tiktok.com/@yomiwholesalenails)
+- [Instagram](https://www.instagram.com/yominails_handmade/)
+- [Facebook](https://www.facebook.com/profile.php?id=61597189274960)
+
+## Data
+
+- [Organization](https://wholesale.yominails.com/data/organization.json)
+- [Site](https://wholesale.yominails.com/data/site.json)

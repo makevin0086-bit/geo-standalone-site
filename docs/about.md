@@ -1,0 +1,35 @@
+# About Yomi Nails
+
+Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.
+
+- **Company** — Yiwu Manqiu E-Commerce Business
+- **Brand** — Yomi Nails
+- **Location** — Yiwu, Zhejiang, China
+- **Main products** — Handmade press-on nails and custom nail sets
+- **Customers** — Nail salons, boutiques, market vendors, and resellers
+- **Production** — Lianyungang, Jiangsu · Jining, Shandong
+- **Email** — yominails@163.com
+
+Yiwu Manqiu E-Commerce Business operates Yomi Nails in Yiwu, Zhejiang, China. Our production workshops are in Lianyungang, Jiangsu, and Jining, Shandong. At the workbench, our nail artists mount each tip on a stand, paint the design and place small details by hand. Before packing, we check the individual nails and the finished set.
+
+## Lianyungang, Jiangsu
+
+Rows of illuminated workbenches on the production floor in Lianyungang, China.
+
+![Lianyungang, Jiangsu](https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-lianyungang-workshop.webp)
+
+## Jining, Shandong
+
+Each station in our Jining studio has a task lamp and a tray of tools.
+
+![Jining, Shandong](https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-jining-studio.webp)
+
+## Hand finishing
+
+An artist places tiny embellishments on pink press-on nails, one at a time.
+
+![Hand finishing](https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nail-art-handwork.webp)
+
+[Yomi Nails · HTML source](../about.html)
+
+[Brand Knowledge Base](README.md)

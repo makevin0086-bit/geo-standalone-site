@@ -1,0 +1,549 @@
+{
+  "version": "en",
+  "form": 1,
+  "about": [
+    {
+      "key": "company_name",
+      "label_zh": "企业名称",
+      "label_en": "Company",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yiwu Manqiu E-Commerce Business",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "brand_name",
+      "label_zh": "品牌",
+      "label_en": "Brand",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yomi Nails",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nails-logo.webp"
+      ],
+      "image_captions": [
+        "Yomi Nails"
+      ]
+    },
+    {
+      "key": "site_intro",
+      "label_zh": "简介",
+      "label_en": "Overview",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nails-factory-and-studio.webp"
+      ],
+      "image_captions": [
+        "The Yomi Nails production floor in Lianyungang, the Jining studio and a nail artist placing decorations on pink press-on nails by hand"
+      ]
+    },
+    {
+      "key": "location",
+      "label_zh": "所在地",
+      "label_en": "Location",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yiwu, Zhejiang, China",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "major_products",
+      "label_zh": "主营产品",
+      "label_en": "Main products",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Handmade press-on nails and custom nail sets",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "applications",
+      "label_zh": "客户",
+      "label_en": "Customers",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Nail salons, boutiques, market vendors, and resellers",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "advantages",
+      "label_zh": "生产能力",
+      "label_en": "Production",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yiwu Manqiu E-Commerce Business operates Yomi Nails in Yiwu, Zhejiang, China. Our production workshops are in Lianyungang, Jiangsu, and Jining, Shandong. At the workbench, our nail artists mount each tip on a stand, paint the design and place small details by hand. Before packing, we check the individual nails and the finished set.",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-lianyungang-workshop.webp",
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-jining-studio.webp",
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nail-art-handwork.webp"
+      ],
+      "image_captions": [
+        "Rows of illuminated workbenches on the production floor in Lianyungang, China.",
+        "Each station in our Jining studio has a task lamp and a tray of tools.",
+        "An artist places tiny embellishments on pink press-on nails, one at a time."
+      ]
+    },
+    {
+      "key": "company_video",
+      "label_zh": "企业宣传片",
+      "label_en": "Company Video",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "year_established",
+      "label_zh": "成立时间",
+      "label_en": "Year Established",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "company_history",
+      "label_zh": "发展历程",
+      "label_en": "Company History",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "employees",
+      "label_zh": "人数",
+      "label_en": "Number of employees",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "site_area",
+      "label_zh": "占地面积",
+      "label_en": "Site Area",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "annual_turnover",
+      "label_zh": "年营业额",
+      "label_en": "Annual Turnover",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "sales_area",
+      "label_zh": "销售区域",
+      "label_en": "Target Sales Area",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "founder",
+      "label_zh": "创始人简介",
+      "label_en": "Founder's Profile",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "certifications",
+      "label_zh": "资质证书名称",
+      "label_en": "Certifications",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "business_reg",
+      "label_zh": "工商注册信息",
+      "label_en": "Business Registration Information",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "additional",
+      "label_zh": "其他补充介绍",
+      "label_en": "Additional Information",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "policy",
+      "label_zh": "起批与包邮",
+      "label_en": "Wholesale terms",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.",
+      "images": [],
+      "image_captions": []
+    }
+  ],
+  "contact": [
+    {
+      "key": "corp_name",
+      "label_zh": "公司名称",
+      "label_en": "Company name",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yiwu Manqiu E-Commerce Business",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "contact_person",
+      "label_zh": "联系人",
+      "label_en": "Contact",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yomi Nails Wholesale Team",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "address",
+      "label_zh": "地址",
+      "label_en": "Address",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "Yiwu, Zhejiang, China",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "telephone",
+      "label_zh": "电话",
+      "label_en": "Phone",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "+8618969936610",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "email",
+      "label_zh": "邮箱",
+      "label_en": "Email",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "yominails@163.com",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "whatsapp",
+      "label_zh": "即时通讯",
+      "label_en": "WhatsApp",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "https://wa.me/8618969936610",
+      "images": [],
+      "image_captions": []
+    },
+    {
+      "key": "website",
+      "label_zh": "官网",
+      "label_en": "Website",
+      "placeholder_zh": "",
+      "placeholder_en": "",
+      "value": "https://yominails.com/",
+      "images": [],
+      "image_captions": []
+    }
+  ],
+  "contact_seen": [
+    "corp_name",
+    "contact_person",
+    "address",
+    "telephone",
+    "email",
+    "whatsapp",
+    "website"
+  ],
+  "platforms": [
+    {
+      "key": "tiktok",
+      "label_en": "TikTok",
+      "label_zh": "TikTok",
+      "url": "https://www.tiktok.com/@yomiwholesalenails"
+    },
+    {
+      "key": "instagram",
+      "label_en": "Instagram",
+      "label_zh": "Instagram",
+      "url": "https://www.instagram.com/yominails_handmade/"
+    },
+    {
+      "key": "facebook",
+      "label_en": "Facebook",
+      "label_zh": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61597189274960"
+    }
+  ],
+  "product_categories": [
+    {
+      "id": "c1",
+      "name_en": "Tapered sides",
+      "name_zh": "",
+      "description": "The sides narrow toward the tip. Compare a rounded almond tip, a pointed stiletto and the flat end of a coffin nail.",
+      "children": [
+        {
+          "id": "c1_1",
+          "name_en": "Almond Press-On Nails",
+          "name_zh": "",
+          "description": "Almond nails taper gently to a rounded point. On a French manicure, the white edge follows that curve in a soft arc."
+        },
+        {
+          "id": "c1_2",
+          "name_en": "Stiletto Press-On Nails",
+          "name_zh": "",
+          "description": "Stiletto nails narrow to a sharp point. We use the extra length for details such as gold striping, raised bows and pearls."
+        },
+        {
+          "id": "c1_3",
+          "name_en": "Coffin Press-On Nails",
+          "name_zh": "",
+          "description": "Coffin nails taper at the sides and finish with a narrow, flat tip. The long shape leaves space for sculpted details like strawberries and ice cream cones."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name_en": "Straight sides",
+      "name_zh": "",
+      "description": "Compare the crisp corners of a square tip with the softer corners of a squoval tip.",
+      "children": [
+        {
+          "id": "c2_1",
+          "name_en": "Square Press-On Nails",
+          "name_zh": "",
+          "description": "Straight sides and a flat tip give square nails room for detail, even on shorter sets. Look for tiny painted dots and raised flowers."
+        },
+        {
+          "id": "c2_2",
+          "name_en": "Squoval Press-On Nails",
+          "name_zh": "",
+          "description": "Squoval nails have a flat edge with softly rounded corners. Our short tropical set pairs this easy-to-wear shape with miniature fruit and palm trees."
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "title": "Nude Pink French Tip Almond Press-On Nails",
+      "content": "Fine gold flowers and tiny pearls sit along the French tips of this nude pink almond set. Handmade in acrylic in sizes S, M and L.",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-french-tip-almond-e196.webp"
+      ],
+      "image_captions": [
+        "Nude pink French tip almond press-on nails with gold accents on a white tray"
+      ],
+      "category_l1": "c1",
+      "category_l2": "c1_1",
+      "category_l1_label": "Tapered sides",
+      "category_l2_label": "Almond Press-On Nails",
+      "category_labels": [
+        "Tapered sides",
+        "Almond Press-On Nails"
+      ],
+      "recommend": true
+    },
+    {
+      "title": "Short Pink Tropical Squoval Press-On Nails",
+      "content": "Look closely and you’ll see tiny palm trees and papaya seeds among the raised pink flowers. This short acrylic set includes 10 nails and adhesive tabs. Sizes XS, S, M and L.",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-tropical-squoval-l331.webp"
+      ],
+      "image_captions": [
+        "Short pink squoval nails with palm trees, sliced papaya and raised tropical flowers"
+      ],
+      "category_l1": "c2",
+      "category_l2": "c2_2",
+      "category_l1_label": "Straight sides",
+      "category_l2_label": "Squoval Press-On Nails",
+      "category_labels": [
+        "Straight sides",
+        "Squoval Press-On Nails"
+      ],
+      "recommend": false
+    },
+    {
+      "title": "Short Pink & Pistachio Floral Square Press-On Nails",
+      "content": "Look for the tiny ladybug on the dotted nail. Pale pink blossoms and pearl centers sit alongside glossy pistachio swirls on short, flat tips. Handmade acrylic set in XS, S, M and L.",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-pistachio-floral-square-6450.webp"
+      ],
+      "image_captions": [
+        "Short square nails with pink blossoms, pistachio swirls and a ladybug accent"
+      ],
+      "category_l1": "c2",
+      "category_l2": "c2_1",
+      "category_l1_label": "Straight sides",
+      "category_l2_label": "Square Press-On Nails",
+      "category_labels": [
+        "Straight sides",
+        "Square Press-On Nails"
+      ],
+      "recommend": false
+    },
+    {
+      "title": "Pink & Gold Bow Stiletto Press-On Nails",
+      "content": "A tiny pink bow sits between narrow gold stripes. Clear points, rosy French tips and pearl details give the two hands slightly different patterns. Handmade acrylic nails with a sharp stiletto tip.",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-pink-bow-stiletto-6491.webp"
+      ],
+      "image_captions": [
+        "Pink stiletto nails with clear tips, gold stripes, pearl accents and a bow"
+      ],
+      "category_l1": "c1",
+      "category_l2": "c1_2",
+      "category_l1_label": "Tapered sides",
+      "category_l2_label": "Stiletto Press-On Nails",
+      "category_labels": [
+        "Tapered sides",
+        "Stiletto Press-On Nails"
+      ],
+      "recommend": false
+    },
+    {
+      "title": "Strawberry & Ice Cream Coffin Press-On Nails",
+      "content": "A sculpted strawberry runs the length of one nail. The others feature ice cream scoops, bright pink lips and ribbed candy stripes over a pink and orange gradient. Long coffin tips with a glossy finish.",
+      "images": [
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-strawberry-coffin-ly009.webp"
+      ],
+      "image_captions": [
+        "Long pink and orange coffin nails with sculpted strawberries, ice cream and red lips"
+      ],
+      "category_l1": "c1",
+      "category_l2": "c1_3",
+      "category_l1_label": "Tapered sides",
+      "category_l2_label": "Coffin Press-On Nails",
+      "category_labels": [
+        "Tapered sides",
+        "Coffin Press-On Nails"
+      ],
+      "recommend": false
+    }
+  ],
+  "faqs": [
+    {
+      "title": "What’s the minimum wholesale order for press-on nails?",
+      "content": "You can buy 1 set if the design is in stock. In-stock orders of $40 or more ship free. For out-of-stock designs and custom orders, including designs made from your photo, the minimum is 20 sets."
+    },
+    {
+      "title": "Can I mix designs or sizes in one wholesale order?",
+      "content": "Yes, you can mix in-stock designs, even if you only want one set of each. Send us the sizes you need for each design and we’ll check what’s available."
+    },
+    {
+      "title": "Can I order a sample before buying in bulk?",
+      "content": "Yes. You can order 1 in-stock set to check the fit, color and finish. If you’d like us to make a design from a photo, send it over for a quote. Custom orders start at 20 sets."
+    },
+    {
+      "title": "How do I get a wholesale quote?",
+      "content": "Send a link or photo for each design, the number of sets you want and your country and postal code. If you’d like your logo on the packaging, include it with your request."
+    },
+    {
+      "title": "When will my order ship, and is shipping free?",
+      "content": "In-stock orders of $40 or more ship free. We usually need 3–5 business days to prepare in-stock orders. Delivery time depends on your destination. For an out-of-stock or custom design, send us the quantity, country and postal code so we can check the timing and shipping cost."
+    },
+    {
+      "title": "What comes in each set?",
+      "content": "It depends on the design. For example, the Short Pink Tropical Squoval set includes 10 nails and adhesive tabs. Check the listing for the set you want, especially if you prefer glue."
+    },
+    {
+      "title": "Where are Yomi Nails press-ons made?",
+      "content": "Our nail artists work in Lianyungang, Jiangsu, and Jining, Shandong, China. Yomi Nails is operated by Yiwu Manqiu E-Commerce Business in Yiwu, Zhejiang."
+    },
+    {
+      "title": "Can you make press-on nails from my photo?",
+      "content": "Yes. Send us a clear photo, the shape and length you want, and how many sets you need. We’ll confirm which details we can make and quote the price and production time. Custom orders start at 20 sets."
+    },
+    {
+      "title": "How do I remove press-on nails without pulling them off?",
+      "content": "For adhesive tabs, soak your fingertips in warm, soapy water and gently roll the tabs away as the edges loosen. If a nail still feels stuck, give it more time. For nail glue, follow the removal directions on the bottle."
+    },
+    {
+      "title": "How long do press-on nails last?",
+      "content": "Five to ten days is common, though it depends on the adhesive and how well the nails fit. Tabs work well for a weekend. For a longer stretch, nail glue can hold for up to about two weeks."
+    },
+    {
+      "title": "Why buff your nails before applying press-ons?",
+      "content": "A light buff takes the shine off the nail so the adhesive has something to grip. A few gentle passes with a fine buffer are enough. Wipe away the dust before you apply the nails."
+    },
+    {
+      "title": "How do I apply press-on nails?",
+      "content": "Lay out all ten nails in order first. On clean, dry nails, apply your tabs or glue as directed. Line up each press-on just above the cuticle, lower it toward the tip and hold it firmly for 10–20 seconds."
+    },
+    {
+      "title": "How can I make my press-on nails last longer?",
+      "content": "Check the fit before you reach for the glue. If you have to press hard to flatten a nail, the sides may lift later. Try a different size, wipe off any oil and keep your hands dry for the first hour."
+    },
+    {
+      "title": "How do I get leftover nail glue off my nails?",
+      "content": "Use a nail glue remover as directed on the label. Once the glue softens, gently wipe it away. If a patch won’t budge, repeat the process instead of scraping it off."
+    },
+    {
+      "title": "Can I reuse press-on nails?",
+      "content": "Yes, if they’re still in good shape. Tabs are handy if you want to wear the same set again. Peel off the old tabs, clean and dry the nails, then put them back in their tray. Use fresh tabs next time."
+    },
+    {
+      "title": "How do I measure my nails for press-ons?",
+      "content": "Wrap a strip of paper across the widest part of each nail, following the curve. Mark both edges, flatten the paper and measure between the marks in millimeters. Check both hands against the size chart. Your two thumbs may need different sizes."
+    },
+    {
+      "title": "How do I prep my nails for press-ons?",
+      "content": "Wash and dry your hands, then gently push back your cuticles. Wipe each nail with a prep pad and let it dry. Save the hand cream and cuticle oil for later, since even a little oil can keep the tabs from sticking."
+    },
+    {
+      "title": "What are the best press-on nails for everyday wear?",
+      "content": "If you type all day or wear gloves at work, try a short oval or squoval set. The rounded corners are less likely to catch on fabric. Check the width, too. Each nail should sit comfortably from side to side without pinching."
+    }
+  ],
+  "cases": [],
+  "news": [],
+  "theme": {
+    "color": "#633934"
+  },
+  "advanced": {
+    "custom_domain": "wholesale.yominails.com",
+    "cross_lang_link": false
+  },
+  "updated_at": "2026-12-16",
+  "_cross_lang": {
+    "enabled": false,
+    "alt_url": "",
+    "alt_lang": "",
+    "current_lang": "en"
+  },
+  "_repo_url": "https://github.com/makevin0086-bit/geo-standalone-site"
+}

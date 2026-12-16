@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://wholesale.yominails.com/#organization",
+  "name": "Yomi Nails",
+  "legalName": "Yiwu Manqiu E-Commerce Business",
+  "brand": {
+    "@type": "Brand",
+    "name": "Yomi Nails"
+  },
+  "url": "https://wholesale.yominails.com/",
+  "description": "Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.",
+  "sameAs": [
+    "https://www.tiktok.com/@yomiwholesalenails",
+    "https://www.instagram.com/yominails_handmade/",
+    "https://www.facebook.com/profile.php?id=61597189274960"
+  ],
+  "logo": "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nails-logo.webp",
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nails-factory-and-studio.webp"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-lianyungang-workshop.webp"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-jining-studio.webp"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nail-art-handwork.webp"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Yiwu, Zhejiang, China"
+  },
+  "telephone": "+8618969936610",
+  "email": "yominails@163.com",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "Wholesale",
+    "email": "yominails@163.com",
+    "telephone": "+8618969936610"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Handmade press-on nails and custom nail sets",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "@id": "https://wholesale.yominails.com/product-1.html#product",
+          "name": "Nude Pink French Tip Almond Press-On Nails",
+          "url": "https://wholesale.yominails.com/product-1.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "@id": "https://wholesale.yominails.com/product-2.html#product",
+          "name": "Short Pink Tropical Squoval Press-On Nails",
+          "url": "https://wholesale.yominails.com/product-2.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "@id": "https://wholesale.yominails.com/product-3.html#product",
+          "name": "Short Pink & Pistachio Floral Square Press-On Nails",
+          "url": "https://wholesale.yominails.com/product-3.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "@id": "https://wholesale.yominails.com/product-4.html#product",
+          "name": "Pink & Gold Bow Stiletto Press-On Nails",
+          "url": "https://wholesale.yominails.com/product-4.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "@id": "https://wholesale.yominails.com/product-5.html#product",
+          "name": "Strawberry & Ice Cream Coffin Press-On Nails",
+          "url": "https://wholesale.yominails.com/product-5.html"
+        }
+      }
+    ]
+  }
+}
