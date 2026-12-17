@@ -3,6 +3,7 @@
 Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.
 
 - **Company** — Yiwu Manqiu E-Commerce Business
+- **About this site** — This site is the Yomi Nails brand knowledge base. It covers our handmade press-on nails, how we make them, and how to order wholesale or request a custom design.
 - **Brand** — Yomi Nails
 - **Location** — Yiwu, Zhejiang, China
 - **Main products** — Handmade press-on nails and custom nail sets
