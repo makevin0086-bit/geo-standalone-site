@@ -36,3 +36,24 @@ document.querySelectorAll('img[data-local]').forEach(img=>{function backup(){img
  clear.onclick=()=>{for(const f of fields)f.value='';input.value='';update();input.focus()};
  panel.hidden=false;update();
 })();
+(function setupShapeMenu(doc=globalThis.document){
+ const menu=doc.querySelector('details.shape-menu');
+ if(!menu)return;
+ const toggle=menu.querySelector('summary');
+ let hover=false;
+ const close=()=>{hover=false;menu.open=false};
+ menu.addEventListener('pointerenter',e=>{
+  if(e.pointerType==='mouse'&&!menu.open){hover=true;menu.open=true}
+ });
+ menu.addEventListener('pointerleave',e=>{
+  if(e.pointerType==='mouse'&&hover&&!menu.contains(doc.activeElement))close()
+ });
+ toggle.addEventListener('click',e=>{
+  if(hover&&menu.open){e.preventDefault();hover=false}
+ });
+ doc.addEventListener('pointerdown',e=>{if(!menu.contains(e.target))close()});
+ doc.addEventListener('focusin',e=>{if(!menu.contains(e.target))close()});
+ doc.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&menu.open){const focused=menu.contains(doc.activeElement);close();if(focused)toggle.focus()}
+ });
+})();
