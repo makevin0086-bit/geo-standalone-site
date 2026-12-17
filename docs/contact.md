@@ -1,7 +1,7 @@
 # Contact Yomi Nails
 
 - **Company** — Yiwu Manqiu E-Commerce Business
-- **Contact** — Yomi Nails Wholesale Team
+- **Contact** — Wang Yun
 - **Business location** — Yiwu, Zhejiang, China
 - **Phone** — +8618969936610
 - **Email** — yominails@163.com
