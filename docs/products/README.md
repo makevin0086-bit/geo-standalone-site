@@ -32,13 +32,14 @@ Compare the crisp corners of a square tip with the softer corners of a squoval t
 
 Straight sides and a flat tip give square nails room for detail, even on shorter sets. Look for tiny painted dots and raised flowers.
 
+- [Blue Gem & Purple Swirl Square Press-On Nails](product-2.md)
 - [Short Pink & Pistachio Floral Square Press-On Nails](product-3.md)
 
 ### [Squoval Press-On Nails](../../category-2-2.html)
 
-Squoval nails have a flat edge with softly rounded corners. Our short tropical set pairs this easy-to-wear shape with miniature fruit and palm trees.
+Squoval nails have a flat tip with gently rounded corners. For more defined corners, try a square set.
 
-- [Short Pink Tropical Squoval Press-On Nails](product-2.md)
+
 
 [Yomi Nails · HTML source](../../products.html)
 

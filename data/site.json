@@ -353,7 +353,7 @@
           "id": "c2_2",
           "name_en": "Squoval Press-On Nails",
           "name_zh": "",
-          "description": "Squoval nails have a flat edge with softly rounded corners. Our short tropical set pairs this easy-to-wear shape with miniature fruit and palm trees."
+          "description": "Squoval nails have a flat tip with gently rounded corners. For more defined corners, try a square set."
         }
       ]
     }
@@ -379,21 +379,21 @@
       "recommend": true
     },
     {
-      "title": "Short Pink Tropical Squoval Press-On Nails",
-      "content": "Look closely and you’ll see tiny palm trees and papaya seeds among the raised pink flowers. This short acrylic set includes 10 nails and adhesive tabs. Sizes XS, S, M and L.",
+      "title": "Blue Gem & Purple Swirl Square Press-On Nails",
+      "content": "One thumbnail features a raised blue flower. The other has a blue teardrop gem with a gold-colored rim over teal and purple. Each of the eight smaller nails has its own design, from burgundy dots to a silver spiral.\n\nStyle 6485 includes 10 hand-painted acrylic nails and adhesive tabs. Available in XS, S, M and L.",
       "images": [
-        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-tropical-squoval-l331.webp"
+        "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-blue-gem-purple-square-6485.webp"
       ],
       "image_captions": [
-        "Short pink squoval nails with palm trees, sliced papaya and raised tropical flowers"
+        "Ten square press-on nails with a raised blue flower, a gold-rimmed blue gem and purple swirls on a white tray"
       ],
       "category_l1": "c2",
-      "category_l2": "c2_2",
+      "category_l2": "c2_1",
       "category_l1_label": "Straight sides",
-      "category_l2_label": "Squoval Press-On Nails",
+      "category_l2_label": "Square Press-On Nails",
       "category_labels": [
         "Straight sides",
-        "Squoval Press-On Nails"
+        "Square Press-On Nails"
       ],
       "recommend": false
     },
@@ -478,7 +478,7 @@
     },
     {
       "title": "What comes in each set?",
-      "content": "It depends on the design. For example, the Short Pink Tropical Squoval set includes 10 nails and adhesive tabs. Check the listing for the set you want, especially if you prefer glue."
+      "content": "The blue gem and purple swirl set (6485) comes with 10 nails and adhesive tabs. Accessories vary by design, so check the product description if you prefer glue."
     },
     {
       "title": "Where are Yomi Nails press-ons made?",

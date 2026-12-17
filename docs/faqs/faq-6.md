@@ -1,6 +1,6 @@
 # What comes in each set?
 
-It depends on the design. For example, the Short Pink Tropical Squoval set includes 10 nails and adhesive tabs. Check the listing for the set you want, especially if you prefer glue.
+The blue gem and purple swirl set (6485) comes with 10 nails and adhesive tabs. Accessories vary by design, so check the product description if you prefer glue.
 
 [Yomi Nails · HTML source](../../faq-6.html)
 

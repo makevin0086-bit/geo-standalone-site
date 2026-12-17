@@ -32,7 +32,7 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 ## Product directory
 
 - [Nude Pink French Tip Almond Press-On Nails](docs/products/product-1.md)
-- [Short Pink Tropical Squoval Press-On Nails](docs/products/product-2.md)
+- [Blue Gem & Purple Swirl Square Press-On Nails](docs/products/product-2.md)
 - [Short Pink & Pistachio Floral Square Press-On Nails](docs/products/product-3.md)
 - [Pink & Gold Bow Stiletto Press-On Nails](docs/products/product-4.md)
 - [Strawberry & Ice Cream Coffin Press-On Nails](docs/products/product-5.md)
