@@ -6,6 +6,10 @@ Straight sides / Square Press-On Nails
 
 Look for the tiny ladybug on the dotted nail. Pale pink blossoms and pearl centers sit alongside glossy pistachio swirls on short, flat tips. Handmade acrylic set in XS, S, M and L.
 
+- **Length** — Short
+- **Style** — Floral
+- **Material** — Acrylic
+
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
 
 [Yomi Nails · HTML source](../../product-3.html)

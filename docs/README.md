@@ -1,4 +1,4 @@
-# Yomi Nails Brand Knowledge Base
+# Wholesale Press-On Nails by Yomi Nails
 
 Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.
 
@@ -16,6 +16,9 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 
 - [About](about.md)
 - [Products](products/README.md)
+- [Wholesale](wholesale.md)
+- [Custom](custom.md)
+- [Buying guide](guide.md)
 - [Platforms](platforms.md)
 - [FAQ](faqs/README.md)
 - [Cases](cases/README.md)

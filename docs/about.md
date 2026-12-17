@@ -10,6 +10,8 @@ Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors
 - **Production** — Lianyungang, Jiangsu · Jining, Shandong
 - **Email** — yominails@163.com
 
+## Press-On Nail Supplier in China
+
 Yiwu Manqiu E-Commerce Business operates Yomi Nails in Yiwu, Zhejiang, China. Our production workshops are in Lianyungang, Jiangsu, and Jining, Shandong. At the workbench, our nail artists mount each tip on a stand, paint the design and place small details by hand. Before packing, we check the individual nails and the finished set.
 
 ## Lianyungang, Jiangsu

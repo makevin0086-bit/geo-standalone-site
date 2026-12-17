@@ -6,6 +6,9 @@ Tapered sides / Coffin Press-On Nails
 
 A sculpted strawberry runs the length of one nail. The others feature ice cream scoops, bright pink lips and ribbed candy stripes over a pink and orange gradient. Long coffin tips with a glossy finish.
 
+- **Length** — Long
+- **Style** — 3D
+
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
 
 [Yomi Nails · HTML source](../../product-5.html)

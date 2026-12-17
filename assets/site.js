@@ -3,8 +3,16 @@ document.querySelectorAll('img[data-local]').forEach(img=>{function backup(){img
  const q=document.getElementById('q'),results=document.getElementById('results'),info=document.getElementById('count');
  if(!q)return;
  const db=JSON.parse(document.getElementById('local-index').textContent);
- const render=()=>{const words=q.value.toLowerCase().replace(/[-–]/g,' ').trim().split(/\s+/),hits=db.filter(i=>words.every(w=>(i.t+' '+i.k+' '+i.b).toLowerCase().replace(/[-–]/g,' ').includes(w)));
- info.textContent=hits.length?hits.length+' results':'No matches. Try “sample”, “shipping” or “almond”.';
+ const normalize=t=>t.toLowerCase().replace(/[-–]/g,' ').replace(/\s+/g,' ').trim();
+ const render=()=>{
+ const phrase=normalize(q.value),words=phrase.split(' ');
+ const score=i=>{
+  const title=normalize(i.t),kind=normalize(i.k);
+  return (title===phrase||kind===phrase?100:0)+(title.includes(phrase)?25:0)+words.reduce((n,w)=>n+(title.includes(w)?4:0)+(kind.includes(w)?2:0),0);
+ };
+ const hits=db.filter(i=>{const full=normalize([i.t,i.k,i.b].join(' '));return words.every(w=>full.includes(w))});
+ if(phrase)hits.sort((a,b)=>score(b)-score(a));
+  info.textContent=hits.length?hits.length+' results':'No matches. Try “sample”, “shipping” or “almond”.';
  results.replaceChildren();
  for(const item of hits){const li=document.createElement('li'),a=document.createElement('a'),k=document.createElement('small'),desc=document.createElement('p');a.href=item.u;a.textContent=item.t;k.textContent=item.k;desc.textContent=item.b.slice(0,160)+(item.b.length>160?'…':'');li.append(k,a,desc);results.append(li)}
  };

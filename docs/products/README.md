@@ -1,6 +1,52 @@
-# Products
+# Handmade Press-On Nails by Shape, Length & Style
 
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
+
+- [How to Choose a Press-On Nail Wholesale Supplier for US Salons](../wholesale.md)
+- [When to Move Into Custom Designs and Private Label](../custom.md)
+- [What are the best press on nails](../guide.md)
+
+## By length
+
+### Short Press-On Nails
+
+- [Blue Gem & Purple Swirl Square Press-On Nails](product-2.md)
+- [Short Pink & Pistachio Floral Square Press-On Nails](product-3.md)
+
+### Long Press-On Nails
+
+- [Strawberry & Ice Cream Coffin Press-On Nails](product-5.md)
+
+## By style
+
+### French Tip Press-On Nails
+
+- [Nude Pink French Tip Almond Press-On Nails](product-1.md)
+
+### Gem Press-On Nails
+
+- [Blue Gem & Purple Swirl Square Press-On Nails](product-2.md)
+
+### Floral Press-On Nails
+
+- [Short Pink & Pistachio Floral Square Press-On Nails](product-3.md)
+
+### Bow Press-On Nails
+
+- [Pink & Gold Bow Stiletto Press-On Nails](product-4.md)
+
+### 3D Press-On Nails
+
+- [Strawberry & Ice Cream Coffin Press-On Nails](product-5.md)
+
+## By material
+
+### Acrylic Press-On Nails
+
+- [Nude Pink French Tip Almond Press-On Nails](product-1.md)
+- [Blue Gem & Purple Swirl Square Press-On Nails](product-2.md)
+- [Short Pink & Pistachio Floral Square Press-On Nails](product-3.md)
+- [Pink & Gold Bow Stiletto Press-On Nails](product-4.md)
 
 ## [Tapered sides](../../category-1.html)
 

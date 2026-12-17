@@ -6,6 +6,9 @@ Tapered sides / Stiletto Press-On Nails
 
 A tiny pink bow sits between narrow gold stripes. Clear points, rosy French tips and pearl details give the two hands slightly different patterns. Handmade acrylic nails with a sharp stiletto tip.
 
+- **Style** — Bow
+- **Material** — Acrylic
+
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
 
 [Yomi Nails · HTML source](../../product-4.html)

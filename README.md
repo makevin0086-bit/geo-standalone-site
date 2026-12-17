@@ -23,6 +23,9 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 | Home | [docs/README.md](docs/README.md) | [index.html](index.html) |
 | About | [docs/about.md](docs/about.md) | [about.html](about.html) |
 | Products | [docs/products/README.md](docs/products/README.md) | [products.html](products.html) |
+| Wholesale | [docs/wholesale.md](docs/wholesale.md) | [wholesale.html](wholesale.html) |
+| Custom | [docs/custom.md](docs/custom.md) | [custom.html](custom.html) |
+| Buying guide | [docs/guide.md](docs/guide.md) | [guide.html](guide.html) |
 | Platforms | [docs/platforms.md](docs/platforms.md) | [platforms.html](platforms.html) |
 | FAQ | [docs/faqs/README.md](docs/faqs/README.md) | [faq.html](faq.html) |
 | Cases | [docs/cases/README.md](docs/cases/README.md) | [cases.html](cases.html) |
