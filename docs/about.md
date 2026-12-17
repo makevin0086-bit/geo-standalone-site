@@ -6,7 +6,7 @@ Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors
 - **About this site** — This site is the Yomi Nails brand knowledge base. It covers our handmade press-on nails, how we make them, and how to order wholesale or request a custom design.
 - **Brand** — Yomi Nails
 - **Location** — Yiwu, Zhejiang, China
-- **Main products** — Handmade press-on nails and custom nail sets
+- **Main products** — Handmade press-on nails in almond, square, coffin and stiletto shapes. Choose from French tips, sculpted 3D flowers, ombré and chrome finishes, or request a custom set.
 - **Customers** — Nail salons, boutiques, market vendors, and resellers
 - **Production** — Lianyungang, Jiangsu · Jining, Shandong
 - **Email** — yominails@163.com
