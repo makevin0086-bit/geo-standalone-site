@@ -6,8 +6,12 @@ Tapered sides / Stiletto Press-On Nails
 
 A tiny pink bow sits between narrow gold stripes. Clear points, rosy French tips and pearl details give the two hands slightly different patterns. Handmade acrylic nails with a sharp stiletto tip.
 
+- **Style code** — 1019-6491
+- **Length** — Long
 - **Style** — Bow
 - **Material** — Acrylic
+- **Color** — Pink
+- **Sizes** — XS, S, M, L
 
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
 

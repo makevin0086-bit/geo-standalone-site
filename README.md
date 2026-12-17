@@ -39,6 +39,19 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 - [Short Pink & Pistachio Floral Square Press-On Nails](docs/products/product-3.md)
 - [Pink & Gold Bow Stiletto Press-On Nails](docs/products/product-4.md)
 - [Strawberry & Ice Cream Coffin Press-On Nails](docs/products/product-5.md)
+- [Green Ombré & Pink Blossom Coffin Press-On Nails](docs/products/product-6.md)
+- [Short White French Tip & Red Flower Square Press-On Nails](docs/products/product-7.md)
+- [Black Butterfly & Silver Crystal Stiletto Press-On Nails](docs/products/product-8.md)
+- [Milky Nude & Amber Floral Almond Press-On Nails](docs/products/product-9.md)
+- [Black Tips & Silver Cross Coffin Press-On Nails](docs/products/product-10.md)
+- [Pink Leopard French Tip Almond Press-On Nails](docs/products/product-11.md)
+- [Aqua Chrome & Silver Vine Stiletto Press-On Nails](docs/products/product-12.md)
+- [Burgundy Flowers & Gold Bows Coffin Press-On Nails](docs/products/product-13.md)
+- [Red Plaid & Christmas Tree Square Press-On Nails](docs/products/product-14.md)
+- [Black & Pink Butterfly Almond Press-On Nails](docs/products/product-15.md)
+- [Navy Tips & Gold Leaf Coffin Press-On Nails](docs/products/product-16.md)
+- [Pastel Butterfly & Pink Heart Stiletto Press-On Nails](docs/products/product-17.md)
+- [Sky Blue Snowflake Square Press-On Nails](docs/products/product-18.md)
 
 ## Frequently asked questions
 

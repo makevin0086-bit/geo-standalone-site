@@ -18,3 +18,21 @@ document.querySelectorAll('img[data-local]').forEach(img=>{function backup(){img
  };
  q.value=new URLSearchParams(location.search).get('q')||'';q.addEventListener('input',render);render();
 })();
+(function setupCatalog(document=globalThis.document){
+ const panel=document.getElementById('catalog-filter');
+ if(!panel)return;
+ const cards=[...document.querySelectorAll('#all-products article')],fields=[...panel.querySelectorAll('select')],input=panel.querySelector('input'),count=panel.querySelector('output'),clear=panel.querySelector('button');
+ const clean=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+ function update(){
+  const q=clean(input.value);let total=0;
+  for(const card of cards){
+   const match=fields.every(f=>!f.value||card.getAttribute('data-'+f.name)===f.value)&&(!q||clean(card.getAttribute('data-sku')+' '+card.textContent).includes(q));
+   card.hidden=!match;if(match)total++;
+  }
+  count.textContent=total?total+' of '+cards.length+' designs':'No matching designs. Try clearing a filter.';
+  clear.disabled=!q&&!fields.some(f=>f.value);
+ }
+ panel.addEventListener('input',update);panel.addEventListener('change',update);
+ clear.onclick=()=>{for(const f of fields)f.value='';input.value='';update();input.focus()};
+ panel.hidden=false;update();
+})();

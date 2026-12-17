@@ -6,8 +6,11 @@ Tapered sides / Almond Press-On Nails
 
 Fine gold flowers and tiny pearls sit along the French tips of this nude pink almond set. Handmade in acrylic in sizes S, M and L.
 
+- **Style code** — E196
 - **Style** — French Tip
 - **Material** — Acrylic
+- **Color** — Pink
+- **Sizes** — S, M, L
 
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
 

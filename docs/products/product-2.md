@@ -8,9 +8,13 @@ One thumbnail features a raised blue flower. The other has a blue teardrop gem w
 
 Style 6485 includes 10 hand-painted acrylic nails and adhesive tabs. Available in XS, S, M and L.
 
+- **Style code** — 1019-006485
 - **Length** — Short
 - **Style** — Gem
 - **Material** — Acrylic
+- **Color** — Purple
+- **Sizes** — XS, S, M, L
+- **Set contents** — 10 nails, adhesive tabs
 
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
 
