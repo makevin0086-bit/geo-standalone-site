@@ -36,7 +36,9 @@
   ],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Yiwu, Zhejiang, China"
+    "addressLocality": "Yiwu",
+    "addressRegion": "Zhejiang",
+    "addressCountry": "CN"
   },
   "telephone": "+8618969936610",
   "email": "yominails@163.com",
