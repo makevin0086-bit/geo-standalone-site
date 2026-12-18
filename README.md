@@ -111,11 +111,11 @@ Every section and guide has a Markdown version.
 - TikTok — <https://www.tiktok.com/@yomiwholesalenails>
 - Instagram — <https://www.instagram.com/yominails_handmade/>
 - Facebook — <https://www.facebook.com/profile.php?id=61597189274960>
+- LinkedIn — <https://www.linkedin.com/in/yun-wang-323b77456/> (Wang Yun)
 
-### Website and contact
+### Website
 
 - Official website — <https://www.yominails.com/>
-- LinkedIn · Wang Yun — <https://www.linkedin.com/in/yun-wang-323b77456/>
 
 ## Source repository
 

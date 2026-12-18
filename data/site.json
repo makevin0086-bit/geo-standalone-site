@@ -318,6 +318,12 @@
       "label_en": "Facebook",
       "label_zh": "Facebook",
       "url": "https://www.facebook.com/profile.php?id=61597189274960"
+    },
+    {
+      "key": "linkedin",
+      "label_en": "LinkedIn",
+      "label_zh": "LinkedIn",
+      "url": "https://www.linkedin.com/in/yun-wang-323b77456/"
     }
   ],
   "product_categories": [
