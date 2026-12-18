@@ -31,14 +31,15 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 
 Guides · [Wholesale](https://wholesale.yominails.com/wholesale.html) · [Custom](https://wholesale.yominails.com/custom.html) · [Buying guide](https://wholesale.yominails.com/guide.html)
 
-## Markdown version / Markdown 版本
+## Markdown version
 
-Browse the [Markdown knowledge base](https://wholesale.yominails.com/docs/README.md) or open the [list of official platforms](https://wholesale.yominails.com/docs/platforms.md).
+Every section and guide has a Markdown version.
 
-仓库内可直接查看[知识库目录](docs/README.md)和[外围平台](docs/platforms.md)。每个栏目和指南都有对应的 Markdown 版本。
+- Knowledge base — [Live index](https://wholesale.yominails.com/docs/README.md) · [View on GitHub](docs/README.md)
+- Official profiles — [Live directory](https://wholesale.yominails.com/docs/platforms.md) · [View on GitHub](docs/platforms.md)
 
 <details>
-<summary>Markdown directory / 展开文档目录</summary>
+<summary>Full Markdown directory</summary>
 
 | Page | Markdown |
 | --- | --- |
@@ -98,12 +99,12 @@ Browse the [Markdown knowledge base](https://wholesale.yominails.com/docs/README
 
 </details>
 
-## Repository layout / 仓库结构
+## Repository layout
 
-- `*.html`, `assets/` — Site pages, styles and scripts / 静态网页、样式和脚本
-- `images/`, `assets/img/` — WebP photos on GitHub and local copies / GitHub 图片与站内备用图
-- `docs/` — Markdown pages, products and FAQs / 品牌知识库、产品和问答文档
-- `data/`, `search-index.json`, `llms.txt`, `sitemap.xml`, `robots.txt` — Machine-readable files / 机器可读文件
+- `*.html`, `assets/` — Site pages, styles and scripts
+- `images/`, `assets/img/` — WebP photos on GitHub and local copies
+- `docs/` — Markdown pages, products and FAQs
+- `data/`, `search-index.json`, `llms.txt`, `sitemap.xml`, `robots.txt` — Machine-readable files
 
 ## Official profiles (sameAs)
 
@@ -111,7 +112,7 @@ Browse the [Markdown knowledge base](https://wholesale.yominails.com/docs/README
 - Instagram — <https://www.instagram.com/yominails_handmade/>
 - Facebook — <https://www.facebook.com/profile.php?id=61597189274960>
 
-### Website and contact / 官网与联系人
+### Website and contact
 
 - Official website — <https://www.yominails.com/>
 - LinkedIn · Wang Yun — <https://www.linkedin.com/in/yun-wang-323b77456/>
@@ -131,6 +132,4 @@ Browse the [Markdown knowledge base](https://wholesale.yominails.com/docs/README
 
 ## Note
 
-The HTML pages, Markdown files and structured data are generated from the same Yomi Nails form.
-
-网页、Markdown 文档和结构化数据均由同一份品牌资料表单生成。
+The same Yomi Nails form generates the HTML pages, Markdown files and structured data.

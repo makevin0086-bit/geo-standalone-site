@@ -4,7 +4,7 @@
   "about": [
     {
       "key": "company_name",
-      "label_zh": "企业名称",
+      "label_zh": "",
       "label_en": "Company",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -14,7 +14,7 @@
     },
     {
       "key": "site_intro",
-      "label_zh": "本站简介",
+      "label_zh": "",
       "label_en": "About this site",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -24,7 +24,7 @@
     },
     {
       "key": "brand_name",
-      "label_zh": "品牌",
+      "label_zh": "",
       "label_en": "Brand",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -38,7 +38,7 @@
     },
     {
       "key": "brand_intro",
-      "label_zh": "品牌简介",
+      "label_zh": "",
       "label_en": "Overview",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -52,7 +52,7 @@
     },
     {
       "key": "location",
-      "label_zh": "所在地",
+      "label_zh": "",
       "label_en": "Location",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -62,7 +62,7 @@
     },
     {
       "key": "major_products",
-      "label_zh": "主营产品",
+      "label_zh": "",
       "label_en": "Main products",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -72,7 +72,7 @@
     },
     {
       "key": "applications",
-      "label_zh": "客户",
+      "label_zh": "",
       "label_en": "Customers",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -82,7 +82,7 @@
     },
     {
       "key": "advantages",
-      "label_zh": "生产能力",
+      "label_zh": "",
       "label_en": "Production",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -100,7 +100,7 @@
     },
     {
       "key": "company_video",
-      "label_zh": "企业宣传片",
+      "label_zh": "",
       "label_en": "Company Video",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -110,7 +110,7 @@
     },
     {
       "key": "year_established",
-      "label_zh": "成立时间",
+      "label_zh": "",
       "label_en": "Year Established",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -120,7 +120,7 @@
     },
     {
       "key": "company_history",
-      "label_zh": "发展历程",
+      "label_zh": "",
       "label_en": "Company History",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -130,7 +130,7 @@
     },
     {
       "key": "employees",
-      "label_zh": "人数",
+      "label_zh": "",
       "label_en": "Number of employees",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -140,7 +140,7 @@
     },
     {
       "key": "site_area",
-      "label_zh": "占地面积",
+      "label_zh": "",
       "label_en": "Site Area",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -150,7 +150,7 @@
     },
     {
       "key": "annual_turnover",
-      "label_zh": "年营业额",
+      "label_zh": "",
       "label_en": "Annual Turnover",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -160,7 +160,7 @@
     },
     {
       "key": "sales_area",
-      "label_zh": "销售区域",
+      "label_zh": "",
       "label_en": "Target Sales Area",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -170,7 +170,7 @@
     },
     {
       "key": "founder",
-      "label_zh": "创始人简介",
+      "label_zh": "",
       "label_en": "Founder's Profile",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -180,7 +180,7 @@
     },
     {
       "key": "certifications",
-      "label_zh": "资质证书名称",
+      "label_zh": "",
       "label_en": "Certifications",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -190,7 +190,7 @@
     },
     {
       "key": "business_reg",
-      "label_zh": "工商注册信息",
+      "label_zh": "",
       "label_en": "Business Registration Information",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -200,7 +200,7 @@
     },
     {
       "key": "additional",
-      "label_zh": "其他补充介绍",
+      "label_zh": "",
       "label_en": "Additional Information",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -210,7 +210,7 @@
     },
     {
       "key": "policy",
-      "label_zh": "起批与包邮",
+      "label_zh": "",
       "label_en": "Wholesale terms",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -222,7 +222,7 @@
   "contact": [
     {
       "key": "corp_name",
-      "label_zh": "公司名称",
+      "label_zh": "",
       "label_en": "Company name",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -232,7 +232,7 @@
     },
     {
       "key": "contact_person",
-      "label_zh": "联系人",
+      "label_zh": "",
       "label_en": "Contact",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -242,7 +242,7 @@
     },
     {
       "key": "address",
-      "label_zh": "地址",
+      "label_zh": "",
       "label_en": "Address",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -252,7 +252,7 @@
     },
     {
       "key": "telephone",
-      "label_zh": "电话",
+      "label_zh": "",
       "label_en": "Phone",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -262,7 +262,7 @@
     },
     {
       "key": "email",
-      "label_zh": "邮箱",
+      "label_zh": "",
       "label_en": "Email",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -272,7 +272,7 @@
     },
     {
       "key": "whatsapp",
-      "label_zh": "即时通讯",
+      "label_zh": "",
       "label_en": "WhatsApp",
       "placeholder_zh": "",
       "placeholder_en": "",
@@ -282,7 +282,7 @@
     },
     {
       "key": "website",
-      "label_zh": "官网",
+      "label_zh": "",
       "label_en": "Website",
       "placeholder_zh": "",
       "placeholder_en": "",
