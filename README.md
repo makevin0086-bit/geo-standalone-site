@@ -1,8 +1,8 @@
 # Yomi Nails
 
-Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.
+**[Yomi Nails · Brand Knowledge Base](https://wholesale.yominails.com/)**
 
-**[Brand Knowledge Base · Markdown](docs/README.md)**
+Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.
 
 ## Entity
 
@@ -18,21 +18,43 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 
 ## Pages
 
-| Section | Markdown | HTML source |
-| --- | --- | --- |
-| Home | [docs/README.md](docs/README.md) | [index.html](index.html) |
-| About | [docs/about.md](docs/about.md) | [about.html](about.html) |
-| Products | [docs/products/README.md](docs/products/README.md) | [products.html](products.html) |
-| Wholesale | [docs/wholesale.md](docs/wholesale.md) | [wholesale.html](wholesale.html) |
-| Custom | [docs/custom.md](docs/custom.md) | [custom.html](custom.html) |
-| Buying guide | [docs/guide.md](docs/guide.md) | [guide.html](guide.html) |
-| Platforms | [docs/platforms.md](docs/platforms.md) | [platforms.html](platforms.html) |
-| FAQ | [docs/faqs/README.md](docs/faqs/README.md) | [faq.html](faq.html) |
-| Cases | [docs/cases/README.md](docs/cases/README.md) | [cases.html](cases.html) |
-| News | [docs/news/README.md](docs/news/README.md) | [news.html](news.html) |
-| Contact | [docs/contact.md](docs/contact.md) | [contact.html](contact.html) |
+| Page | File |
+| --- | --- |
+| Home | [index.html](https://wholesale.yominails.com/) |
+| About | [about.html](https://wholesale.yominails.com/about.html) |
+| Products | [products.html](https://wholesale.yominails.com/products.html) |
+| Platforms (sameAs sources) | [platforms.html](https://wholesale.yominails.com/platforms.html) |
+| FAQ | [faq.html](https://wholesale.yominails.com/faq.html) |
+| Cases | [cases.html](https://wholesale.yominails.com/cases.html) |
+| News | [news.html](https://wholesale.yominails.com/news.html) |
+| Contact | [contact.html](https://wholesale.yominails.com/contact.html) |
 
-## Product directory
+Guides · [Wholesale](https://wholesale.yominails.com/wholesale.html) · [Custom](https://wholesale.yominails.com/custom.html) · [Buying guide](https://wholesale.yominails.com/guide.html)
+
+## Markdown version / Markdown 版本
+
+Browse the [Markdown knowledge base](https://wholesale.yominails.com/docs/README.md) or open the [list of official platforms](https://wholesale.yominails.com/docs/platforms.md).
+
+仓库内可直接查看[知识库目录](docs/README.md)和[外围平台](docs/platforms.md)。每个栏目和指南都有对应的 Markdown 版本。
+
+<details>
+<summary>Markdown directory / 展开文档目录</summary>
+
+| Page | Markdown |
+| --- | --- |
+| Home | [docs/README.md](docs/README.md) |
+| About | [docs/about.md](docs/about.md) |
+| Products | [docs/products/README.md](docs/products/README.md) |
+| Platforms | [docs/platforms.md](docs/platforms.md) |
+| FAQ | [docs/faqs/README.md](docs/faqs/README.md) |
+| Cases | [docs/cases/README.md](docs/cases/README.md) |
+| News | [docs/news/README.md](docs/news/README.md) |
+| Contact | [docs/contact.md](docs/contact.md) |
+| Wholesale | [docs/wholesale.md](docs/wholesale.md) |
+| Custom | [docs/custom.md](docs/custom.md) |
+| Buying guide | [docs/guide.md](docs/guide.md) |
+
+### Product directory
 
 - [Nude Pink French Tip Almond Press-On Nails](docs/products/product-1.md)
 - [Blue Gem & Purple Swirl Square Press-On Nails](docs/products/product-2.md)
@@ -53,7 +75,7 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 - [Pastel Butterfly & Pink Heart Stiletto Press-On Nails](docs/products/product-17.md)
 - [Sky Blue Snowflake Square Press-On Nails](docs/products/product-18.md)
 
-## Frequently asked questions
+### Frequently asked questions
 
 - [What’s the minimum wholesale order for press-on nails?](docs/faqs/faq-1.md)
 - [Can I mix designs or sizes in one wholesale order?](docs/faqs/faq-2.md)
@@ -74,6 +96,41 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 - [How do I prep my nails for press-ons?](docs/faqs/faq-17.md)
 - [What are the best press-on nails for everyday wear?](docs/faqs/faq-18.md)
 
-## Data and discovery
+</details>
 
-[Organization](data/organization.json) · [Site data](data/site.json) · [Search index](search-index.json) · [Sitemap](sitemap.xml) · [Text index](llms.txt) · [Robots](robots.txt)
+## Repository layout / 仓库结构
+
+- `*.html`, `assets/` — Site pages, styles and scripts / 静态网页、样式和脚本
+- `images/`, `assets/img/` — WebP photos on GitHub and local copies / GitHub 图片与站内备用图
+- `docs/` — Markdown pages, products and FAQs / 品牌知识库、产品和问答文档
+- `data/`, `search-index.json`, `llms.txt`, `sitemap.xml`, `robots.txt` — Machine-readable files / 机器可读文件
+
+## Official profiles (sameAs)
+
+- TikTok — <https://www.tiktok.com/@yomiwholesalenails>
+- Instagram — <https://www.instagram.com/yominails_handmade/>
+- Facebook — <https://www.facebook.com/profile.php?id=61597189274960>
+
+### Website and contact / 官网与联系人
+
+- Official website — <https://www.yominails.com/>
+- LinkedIn · Wang Yun — <https://www.linkedin.com/in/yun-wang-323b77456/>
+
+## Source repository
+
+- <https://github.com/makevin0086-bit/geo-standalone-site>
+
+## Machine-readable
+
+- [llms.txt](https://wholesale.yominails.com/llms.txt) — Knowledge base and official accounts
+- [data/organization.json](https://wholesale.yominails.com/data/organization.json) — Organization JSON-LD
+- [data/site.json](https://wholesale.yominails.com/data/site.json) — Brand, product and FAQ data
+- [search-index.json](https://wholesale.yominails.com/search-index.json) — Site search index
+- [sitemap.xml](https://wholesale.yominails.com/sitemap.xml) — XML sitemap
+- [robots.txt](https://wholesale.yominails.com/robots.txt) — Crawler instructions
+
+## Note
+
+The HTML pages, Markdown files and structured data are generated from the same Yomi Nails form.
+
+网页、Markdown 文档和结构化数据均由同一份品牌资料表单生成。
