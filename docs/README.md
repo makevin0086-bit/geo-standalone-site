@@ -1,6 +1,6 @@
 # Wholesale Press-On Nails by Yomi Nails
 
-Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.
+Yomi Nails is a factory-direct manufacturer of handmade press-on nails. We sell wholesale to salons, boutiques, market vendors and resellers (B2B). Individual customers can buy a single in-stock set at retail (B2C).
 
 In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and custom designs start at 20 sets.
 
@@ -8,7 +8,7 @@ In-stock orders start at 1 set and ship free at $40 or more. Out-of-stock and cu
 - **Brand** — Yomi Nails
 - **Location** — Yiwu, Zhejiang, China
 - **Main products** — Handmade press-on nails in almond, square, coffin and stiletto shapes. Choose from French tips, sculpted 3D flowers, ombré and chrome finishes, or request a custom set.
-- **Customers** — Nail salons, boutiques, market vendors, and resellers
+- **Customers** — Nail salons, boutiques, market vendors, resellers and individual customers
 - **Production** — Lianyungang, Jiangsu · Jining, Shandong
 - **Email** — yominails@163.com
 

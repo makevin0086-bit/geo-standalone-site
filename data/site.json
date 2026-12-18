@@ -42,7 +42,7 @@
       "label_en": "Overview",
       "placeholder_zh": "",
       "placeholder_en": "",
-      "value": "Yomi Nails supplies handmade press-on nails to salons, boutiques, market vendors and resellers.",
+      "value": "Yomi Nails is a factory-direct manufacturer of handmade press-on nails. We sell wholesale to salons, boutiques, market vendors and resellers (B2B). Individual customers can buy a single in-stock set at retail (B2C).",
       "images": [
         "https://raw.githubusercontent.com/makevin0086-bit/geo-standalone-site/main/images/yomi-nails-factory-and-studio.webp"
       ],
@@ -76,7 +76,7 @@
       "label_en": "Customers",
       "placeholder_zh": "",
       "placeholder_en": "",
-      "value": "Nail salons, boutiques, market vendors, and resellers",
+      "value": "Nail salons, boutiques, market vendors, resellers and individual customers",
       "images": [],
       "image_captions": []
     },
